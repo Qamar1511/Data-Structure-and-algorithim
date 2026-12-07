@@ -131,3 +131,94 @@ if (num === 0) {
 console.log(count);
 
 }
+
+{
+    let num = 100000;
+    num = Math.abs(100000)
+    let count = 0;
+    if (num===0) {
+        count=1;
+    }else{
+    while (num>0) {
+        num=Math.floor(num/10);
+        count++;
+    }
+    }
+    console.log(count);
+    
+}
+{
+let num = 909090;
+num=Math.abs(num)
+let count=0;
+if(num===0){
+count=1;
+}else{
+while (num>0) {
+    num=Math.floor(num/10)
+    count++;
+}
+}
+console.log(count);
+
+}
+
+
+//Agar humein original number 12345 bhi preserve karna ho aur digits bhi count karne hon, toh kya kar sakte hain?
+//Agar humein original number 12345 bhi preserve karna ho aur digits bhi count karne hon, toh kya kar sakte hain?
+
+{
+let num=12345;
+let temp = num;
+let count =0;
+temp=Math.abs(temp)
+if (temp===0) {
+    count=1;
+}else{
+while (temp>0) {
+    temp=Math.floor(temp/10)
+    count++;
+}
+}
+console.log(count);
+console.log(num);
+
+}
+
+{
+let num = -98765;
+let temp = num;
+temp=Math.abs(temp)
+let count=0;
+
+if (temp===0) {
+    count=1;
+}else
+{
+while (temp>0) {
+    temp=Math.floor(temp/10)
+    count++;
+    }
+}
+console.log(count);
+console.log(num);
+
+}
+
+{
+let num = -10005;
+let temp=num;
+temp=Math.abs(temp)
+let count=0;
+if (temp===0) {
+    count=1;
+}else{
+while(temp>0){
+temp=Math.floor(temp/10);
+count++;
+}
+}
+console.log(count);
+console.log(num);
+
+}
